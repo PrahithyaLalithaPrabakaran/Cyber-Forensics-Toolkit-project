@@ -1,0 +1,9 @@
+# Ignore evidence data and packages
+evidence/
+*.zip
+
+# Python and editor junk
+__pycache__/
+*.pyc
+.vscode/
+.env
